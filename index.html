@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lampistería, Albañilería y Reformas en Sant Boi de Llobregat</title>
+<meta name="description" content="Autónomo de lampistería y albañilería en Sant Boi de Llobregat y Baix Llobregat. Fontanería, electricidad, aire acondicionado, humedades y pladur. Presupuestos gratis por teléfono o WhatsApp.">
+<meta name="theme-color" content="#0F172A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    fontFamily: { display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'], sans: ['Inter', 'system-ui', 'sans-serif'] },
+    colors: { navy: '#0F172A', tool: '#EA580C', wa: '#1FA855', mist: '#F8FAFC' }
+  } }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, sans-serif; color: #0F172A; background: #FFFFFF; }
+  h1, h2, h3, .font-display { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+  .btn { min-height: 54px; display: flex; align-items: center; justify-content: center; gap: .6rem; border-radius: 14px; font-weight: 700; padding: 0 1.25rem; transition: transform .15s ease, filter .15s ease; }
+  .btn:active { transform: scale(.98); }
+  .btn:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #EA580C; outline-offset: 2px; }
+  .field { width: 100%; min-height: 54px; border: 1.5px solid #CBD5E1; border-radius: 12px; padding: 0 14px; background: #fff; font-size: 16px; }
+  .field.invalid { border-color: #DC2626; }
+  @media (max-width: 767px) { body { padding-bottom: 76px; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<!-- Iconos SVG reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.5 8.5 0 0 1-12.600 7.400L3 20.500l1.600-5A8.500 8.500 0 1 1 21 11.500z"/><path fill="currentColor" d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.600-2-1-1 .8a4 4 0 0 1-1.700-1.700l.8-1-1-2z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.300 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></symbol>
+    <symbol id="i-water" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2.500s7 7.200 7 12a7 7 0 0 1-14 0c0-4.800 7-12 7-12z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M4.900 7l14.200 10M4.900 17 19.100 7M9 3.500l3 2.500 3-2.500M9 20.500l3-2.500 3 2.500"/></symbol>
+    <symbol id="i-brick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 4h18v16H3zM3 9.300h18M3 14.700h18M9 4v5.300M15 9.300v5.400M9 14.700V20"/></symbol>
+    <symbol id="i-roof" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 11 12 3l9 8M5 10v10h14V10M9 20v-5h6v5"/></symbol>
+    <symbol id="i-damp" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 3h16v18H4zM8 8v3M12 11v3M16 8v3M8 16v2M16 15v3"/></symbol>
+    <symbol id="i-wall" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 3h16v18H4zM12 3v18M4 12h8"/></symbol>
+    <symbol id="i-paint" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 3h13a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4zM18 6h2v5h-8v3M10 14h4v7h-4z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0zM12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+  </defs>
+</svg>
+
+<!-- 0. BANNER SUPERIOR FIJO (modo muestra) -->
+<div style="position: sticky; top: 0; z-index: 9999; background-color: #f59e0b; color: #ffffff; text-align: center; font-size: 12px; font-weight: 600; padding: 8px 16px;">
+  ⚠️ VISTA PREVIA DE MUESTRA · Pendiente de activación con datos reales
+</div>
+
+<main>
+
+<!-- 1. HERO -->
+<section class="bg-navy text-white">
+  <div class="max-w-5xl mx-auto px-5 pt-10 pb-12 md:py-20">
+    <p class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-orange-300">
+      <span class="text-tool">●</span> Presupuestos gratis sin compromiso · Sant Boi de Llobregat
+    </p>
+    <h1 class="mt-5 text-4xl md:text-6xl font-extrabold leading-[1.1] tracking-tight max-w-3xl">
+      Lampistería, Albañilería y Reformas en Sant Boi
+    </h1>
+    <p class="mt-5 text-lg md:text-xl text-slate-300 max-w-2xl leading-relaxed">
+      Trabajador autónomo responsable y con experiencia. Soluciones rápidas y duraderas en fontanería, electricidad, aire acondicionado, humedades y pladur.
+    </p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-3 max-w-xl">
+      <!-- CAMBIAR TELÉFONO: sustituir 34600000000 y "600 00 00 00" por el número real -->
+      <a href="https://wa.me/34600000000?text=Hola,%20he%20visto%20tu%20tarjeta%20web%20y%20me%20gustar%C3%ADa%20pedir%20presupuesto%20gratuito%20en%20Sant%20Boi"
+         class="btn bg-[#10B981] hover:brightness-95 text-white text-lg flex-1" target="_blank" rel="noopener">
+        <svg class="w-6 h-6" aria-hidden="true"><use href="#i-wa"/></svg>
+        Pedir presupuesto por WhatsApp
+      </a>
+      <a href="tel:+34600000000" class="btn border-2 border-white/40 hover:bg-white/10 text-white text-lg flex-1">
+        <svg class="w-6 h-6" aria-hidden="true"><use href="#i-phone"/></svg>
+        Llamar al 600 00 00 00
+      </a>
+    </div>
+    <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-300">
+      <li class="flex items-center gap-2"><svg class="w-5 h-5 text-tool" aria-hidden="true"><use href="#i-check"/></svg>Consulta gratis por teléfono o WhatsApp</li>
+      <li class="flex items-center gap-2"><svg class="w-5 h-5 text-tool" aria-hidden="true"><use href="#i-check"/></svg>Autónomo con experiencia</li>
+      <li class="flex items-center gap-2"><svg class="w-5 h-5 text-tool" aria-hidden="true"><use href="#i-pin"/></svg>Sant Boi y Baix Llobregat</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 2. SERVICIOS -->
+<section class="bg-mist" id="servicios">
+  <div class="max-w-5xl mx-auto px-5 py-12 md:py-16">
+
+    <h2 class="text-2xl md:text-3xl font-extrabold">1. Lampistería e Instalaciones</h2>
+    <div class="mt-6 grid gap-4 md:grid-cols-3">
+      <article class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="w-12 h-12 rounded-xl bg-orange-50 text-tool grid place-items-center"><svg class="w-7 h-7" aria-hidden="true"><use href="#i-water"/></svg></div>
+        <h3 class="mt-4 text-lg font-bold">Fontanería</h3>
+        <p class="mt-1 text-slate-600">Instalaciones nuevas y reparación de averías o fugas.</p>
+      </article>
+      <article class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="w-12 h-12 rounded-xl bg-orange-50 text-tool grid place-items-center"><svg class="w-7 h-7" aria-hidden="true"><use href="#i-bolt"/></svg></div>
+        <h3 class="mt-4 text-lg font-bold">Electricidad</h3>
+        <p class="mt-1 text-slate-600">Instalaciones eléctricas, cuadros, enchufes y reparaciones.</p>
+      </article>
+      <article class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="w-12 h-12 rounded-xl bg-orange-50 text-tool grid place-items-center"><svg class="w-7 h-7" aria-hidden="true"><use href="#i-snow"/></svg></div>
+        <h3 class="mt-4 text-lg font-bold">Aire Acondicionado</h3>
+        <p class="mt-1 text-slate-600">Instalación y reparación de aparatos de climatización.</p>
+      </article>
+    </div>
+
+    <h2 class="mt-12 text-2xl md:text-3xl font-extrabold">2. Albañilería y Reformas</h2>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+      <article class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="w-12 h-12 rounded-xl bg-orange-50 text-tool grid place-items-center"><svg class="w-7 h-7" aria-hidden="true"><use href="#i-brick"/></svg></div>
+        <h3 class="mt-4 text-lg font-bold">Albañilería General</h3>
+        <p class="mt-1 text-slate-600">Todo tipo de trabajos y arreglos de obra en viviendas y locales.</p>
+      </article>
+      <article class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="w-12 h-12 rounded-xl bg-orange-50 text-tool grid place-items-center"><svg class="w-7 h-7" aria-hidden="true"><use href="#i-roof"/></svg></div>
+        <h3 class="mt-4 text-lg font-bold">Impermeabilización de Cubiertas</h3>
+        <p class="mt-1 text-slate-600">Protección eficaz en terrazas y tejados.</p>
+      </article>
+      <article class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="w-12 h-12 rounded-xl bg-orange-50 text-tool grid place-items-center"><svg class="w-7 h-7" aria-hidden="true"><use href="#i-damp"/></svg></div>
+        <h3 class="mt-4 text-lg font-bold">Humedades e Infiltraciones</h3>
+        <p class="mt-1 text-slate-600">Reparación de filtraciones de agua y daños causados por humedades.</p>
+      </article>
+      <article class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="w-12 h-12 rounded-xl bg-orange-50 text-tool grid place-items-center"><svg class="w-7 h-7" aria-hidden="true"><use href="#i-wall"/></svg></div>
+        <h3 class="mt-4 text-lg font-bold">Trabajos en Pladur</h3>
+        <p class="mt-1 text-slate-600">Tabiques, falsos techos, trasdosados y muebles de obra.</p>
+      </article>
+      <article class="bg-white rounded-2xl border border-slate-200 p-5">
+        <div class="w-12 h-12 rounded-xl bg-orange-50 text-tool grid place-items-center"><svg class="w-7 h-7" aria-hidden="true"><use href="#i-paint"/></svg></div>
+        <h3 class="mt-4 text-lg font-bold">Pintura</h3>
+        <p class="mt-1 text-slate-600">Acabados limpios y renovación de paredes y techos.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. CALCULADOR / FORMULARIO WHATSAPP -->
+<section class="bg-white" id="consulta">
+  <div class="max-w-2xl mx-auto px-5 py-12 md:py-16">
+    <h2 class="text-2xl md:text-3xl font-extrabold">Cuéntame qué necesitas</h2>
+    <p class="mt-2 text-slate-600">Rellena los datos y se abrirá WhatsApp con tu consulta lista para enviar. Es gratis y sin compromiso.</p>
+
+    <div class="mt-6 rounded-2xl bg-navy p-5 md:p-7 text-white">
+      <div class="grid gap-4">
+        <div>
+          <label for="especialidad" class="block text-sm font-semibold mb-1.5">Especialidad</label>
+          <select id="especialidad" class="field text-navy">
+            <option value="">Elige una especialidad</option>
+            <option>Fontanería</option>
+            <option>Electricidad</option>
+            <option>Aire Acondicionado</option>
+            <option>Albañilería General</option>
+            <option>Impermeabilización / Humedades</option>
+            <option>Trabajos en Pladur</option>
+            <option>Pintura</option>
+          </select>
+        </div>
+        <div>
+          <label for="tipo" class="block text-sm font-semibold mb-1.5">Tipo de trabajo</label>
+          <select id="tipo" class="field text-navy">
+            <option value="">Elige el tipo de trabajo</option>
+            <option>Reparación o avería</option>
+            <option>Instalación nueva</option>
+            <option>Reforma o presupuesto</option>
+          </select>
+        </div>
+        <div>
+          <label for="zona" class="block text-sm font-semibold mb-1.5">Zona o barrio</label>
+          <input id="zona" type="text" class="field text-navy" placeholder="Ej. Centre, Marianao, Ciutat Cooperativa, Vinyets..." autocomplete="off">
+        </div>
+        <div>
+          <label for="descripcion" class="block text-sm font-semibold mb-1.5">Breve descripción</label>
+          <input id="descripcion" type="text" class="field text-navy" placeholder="Cuéntame brevemente qué necesitas" autocomplete="off">
+        </div>
+        <p id="error" class="hidden rounded-lg bg-red-100 text-red-800 text-sm font-semibold px-3 py-2" role="alert"></p>
+        <button id="enviar" type="button" class="btn bg-[#10B981] hover:brightness-95 text-white text-lg w-full">
+          <svg class="w-6 h-6" aria-hidden="true"><use href="#i-wa"/></svg>
+          Enviar consulta gratis por WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 5. FOOTER -->
+<footer class="bg-navy text-slate-300 text-center px-5 py-10 text-sm">
+  <p class="font-display font-bold text-white text-base">Servicios de Lampistería y Albañilería · Autónomo</p>
+  <p class="mt-2">Consultas y presupuestos gratuitos · Sant Boi de Llobregat y Baix Llobregat</p>
+  <p class="mt-4 text-slate-400">© 2026 · Tarjeta digital de muestra</p>
+</footer>
+
+<!-- 4. BARRA INFERIOR FIJA (solo móvil) -->
+<nav class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white border-t border-slate-200 p-2 flex gap-2" aria-label="Contacto rápido">
+  <a href="tel:+34600000000" class="btn bg-navy text-white w-1/2">
+    <svg class="w-5 h-5" aria-hidden="true"><use href="#i-phone"/></svg> Llamar
+  </a>
+  <a href="https://wa.me/34600000000" class="btn bg-wa text-white w-1/2" target="_blank" rel="noopener">
+    <svg class="w-5 h-5" aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp
+  </a>
+</nav>
+
+<script>
+  // ===== SUSTITUIR POR EL NÚMERO REAL (formato internacional, sin + ni espacios) =====
+  // Recuerda cambiar también los enlaces tel: y wa.me del HTML y el texto "600 00 00 00".
+  const WA_NUMBER = "34600000000";
+
+  const $ = (id) => document.getElementById(id);
+  const campos = ["especialidad", "tipo", "zona", "descripcion"];
+
+  $("enviar").addEventListener("click", () => {
+    const v = {};
+    campos.forEach((c) => { v[c] = $(c).value.trim(); $(c).classList.remove("invalid"); });
+
+    const faltan = campos.filter((c) => !v[c]);
+    const err = $("error");
+    if (faltan.length) {
+      faltan.forEach((c) => $(c).classList.add("invalid"));
+      err.textContent = "Completa todos los campos para enviar tu consulta.";
+      err.classList.remove("hidden");
+      $(faltan[0]).focus();
+      return;
+    }
+    err.classList.add("hidden");
+
+    const mensaje =
+      "Hola, quisiera una consulta/presupuesto gratuito.\n\n" +
+      "• Especialidad: " + v.especialidad + "\n" +
+      "• Tipo de trabajo: " + v.tipo + "\n" +
+      "• Zona: " + v.zona + "\n" +
+      "• Descripción: " + v.descripcion + "\n\n" +
+      "Enviado desde tu tarjeta web.";
+
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(mensaje), "_blank", "noopener");
+  });
+</script>
+</body>
+</html>
